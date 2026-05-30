@@ -1,0 +1,13 @@
+{
+  "name": "libenergydemo.so",
+  "description": "Minimal Canvas mod template: read and change Sky energy. A learning project. Disable other Canvas mods first. This hooks GameFrame and won't fire if another mod already took it.",
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "patchVersion": 0,
+  "testedGameBuild": 390271,
+  "displayName": "Energy Demo",
+  "author": "you",
+  "githubReleasesUrl": "",
+  "displaysUI": true,
+  "dependencies": []
+}

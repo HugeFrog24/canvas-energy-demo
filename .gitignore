@@ -1,0 +1,4 @@
+/build/
+/.vscode/
+*.so.bak
+.DS_Store
